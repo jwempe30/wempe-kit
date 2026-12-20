@@ -19,7 +19,7 @@ JOE-536 / JOE-537, commit a6681aa) in JOE-538.
 
 Xcode: File > Add Package Dependencies, `https://github.com/jwempe30/wempe-kit.git`,
 rule "Exact Version". Commit the app's `Package.resolved`. The repo is
-private, so the machine (and any CI) needs GitHub access to it.
+public, so CI needs no GitHub token to fetch it.
 
 XcodeGen:
 
