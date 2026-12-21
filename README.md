@@ -27,7 +27,7 @@ XcodeGen:
 packages:
   WempeKit:
     url: https://github.com/jwempe30/wempe-kit.git
-    exactVersion: 0.1.0
+    exactVersion: 0.2.0
 targets:
   MyApp:
     dependencies:

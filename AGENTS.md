@@ -10,7 +10,7 @@ This repo is the house design system (JOE-536, moved here in JOE-538):
 - `web/tokens.generated.css`, `web/motion.generated.ts`: the web output.
 - `scripts/check.sh`: the check and release script.
 
-Consumers: AidenBrew (SwiftPM, exact tag). Ledger Sort and the Ledger web app
+Consumers: AidenBrew and Link Deck (SwiftPM, exact tag). Ledger Sort and the Ledger web app
 still carry their own copy in wempe-ledger until they switch (follow-up).
 
 WempeKit is self-contained: no dependencies, nothing imported from any app.
@@ -49,7 +49,7 @@ the patch version for fixes.
   radius number, or an animation timing (`.snappy`, `.smooth`, `.spring(...)`,
   `.easeInOut(duration:)`) into a view. Use:
   - color: `Kit.Colors.text / textMuted / background / surface / separator`,
-    `Kit.Colors.success / warning / danger`, `Kit.Tone`, `Kit.Accent.teal / amber`,
+    `Kit.Colors.success / warning / danger`, `Kit.Tone`, `Kit.Accent.teal / amber / indigo`,
     `.kitAccent(_:)` once at the app root
   - type: `Kit.font(.body)`, `Kit.font(.title2, weight: .semibold)`, `Kit.figure()` for numbers
   - layout: `Kit.Space.xxs ... xxl` (4, 8, 12, 16, 24, 32, 48), `Kit.Radius.sm ... xl`

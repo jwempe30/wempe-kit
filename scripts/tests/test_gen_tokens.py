@@ -301,11 +301,37 @@ def test_amber_accent_for_aidenbrew(tokens):
         assert (f"accent.amber.{part}", bg) in declared
 
 
+def test_indigo_accent_for_link_deck(tokens):
+    """JOE-551: Link Deck's indigo, with all eight of teal's contrast pairs, in light and dark."""
+    a = tokens["accent"]["indigo"]
+    assert (a["fill"]["light"], a["fill"]["dark"]) == ("#4b47c9", "#7976f0")
+    assert (a["on"]["light"], a["on"]["dark"]) == ("#ffffff", "#0b0a2a")
+    assert (a["text"]["light"], a["text"]["dark"]) == ("#4b47c9", "#a3a1ff")
+    assert (a["solid"]["light"], a["solid"]["dark"]) == ("#4b47c9", "#5955ed")
+    assert (a["onSolid"]["light"], a["onSolid"]["dark"]) == ("#ffffff", "#ffffff")
+    for part in ("fill", "text"):
+        for theme in ("light", "dark"):
+            for ground in ("background", "surface"):
+                assert gen.contrast(a[part][theme], tokens["color"][ground][theme]) >= 4.5
+    declared = {(p["fg"], p["bg"], p["min"]) for p in tokens["contrast"]}
+    expected_indigo_pairs = {(fg.replace("teal", "indigo"), bg.replace("teal", "indigo"), m)
+                             for fg, bg, m in declared if fg.startswith("accent.teal.")}
+    assert len(expected_indigo_pairs) == 8 and expected_indigo_pairs <= declared
+
+
+def test_indigo_rejects_the_old_dark_fill(tokens):
+    """The app's old dark fill #7471f0 is 4.31:1 on surface: the generator refuses it."""
+    tokens["accent"]["indigo"]["fill"]["dark"] = "#7471f0"
+    with pytest.raises(gen.TokenError, match=re.escape("contrast accent.indigo.fill")):
+        gen.validate(tokens)
+
+
 def test_swift_generates_the_accent_lookup(tokens):
     swift = gen.render_swift(tokens)
     assert "case amber" in swift and "case teal" in swift
     assert "case .amber: Kit.Accent(fill: Kit.Tokens.accentAmberFill.hexColor" in swift
     assert "public static var amber: Kit.Accent { named(.amber) }" in swift
+    assert "public static var indigo: Kit.Accent { named(.indigo) }" in swift
     assert 'ColorToken(name: "accentAmberOn", light: 0xFFFFFF, dark: 0x1A0F04, system: nil)' in swift
 
 

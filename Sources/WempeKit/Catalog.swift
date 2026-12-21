@@ -14,7 +14,7 @@ public struct WempeKitCatalog: View {
     @State private var saved = false
     let accent: Kit.AccentName
 
-    /// - Parameter accent: the app accent to preview (teal for the Ledger apps, amber for AidenBrew).
+    /// - Parameter accent: the app accent to preview (teal for the Ledger apps, amber for AidenBrew, indigo for Link Deck).
     public init(accent: Kit.AccentName = .teal) {
         self.accent = accent
     }
@@ -174,6 +174,14 @@ private struct DemoRow: Identifiable, Hashable {
 
 #Preview("Catalog, amber dark") {
     WempeKitCatalog(accent: .amber).preferredColorScheme(.dark)
+}
+
+#Preview("Catalog, indigo light") {
+    WempeKitCatalog(accent: .indigo).preferredColorScheme(.light)
+}
+
+#Preview("Catalog, indigo dark") {
+    WempeKitCatalog(accent: .indigo).preferredColorScheme(.dark)
 }
 
 #Preview("Buttons and pill") {

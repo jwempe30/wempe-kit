@@ -147,7 +147,7 @@ extension Kit {
         public let solid: Color
         public let onSolid: Color
 
-        // `named(_:)` and one static per accent (`Kit.Accent.teal`, `.amber`)
+        // `named(_:)` and one static per accent (`Kit.Accent.teal`, `.amber`, `.indigo`)
         // are generated from design/tokens.json (Generated/Tokens.swift).
     }
 
