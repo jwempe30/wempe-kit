@@ -10,7 +10,7 @@ This repo is the house design system (JOE-536, moved here in JOE-538):
 - `web/tokens.generated.css`, `web/motion.generated.ts`: the web output.
 - `scripts/check.sh`: the check and release script.
 
-Consumers: AidenBrew (SwiftPM, exact tag). Ledger Sort and the Ledger web app
+Consumers: AidenBrew and Link Deck (SwiftPM, exact tag). Ledger Sort and the Ledger web app
 still carry their own copy in wempe-ledger until they switch (follow-up).
 
 WempeKit is self-contained: no dependencies, nothing imported from any app.
