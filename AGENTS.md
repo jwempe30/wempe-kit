@@ -49,7 +49,7 @@ the patch version for fixes.
   radius number, or an animation timing (`.snappy`, `.smooth`, `.spring(...)`,
   `.easeInOut(duration:)`) into a view. Use:
   - color: `Kit.Colors.text / textMuted / background / surface / separator`,
-    `Kit.Colors.success / warning / danger`, `Kit.Tone`, `Kit.Accent.teal / amber`,
+    `Kit.Colors.success / warning / danger`, `Kit.Tone`, `Kit.Accent.teal / amber / indigo`,
     `.kitAccent(_:)` once at the app root
   - type: `Kit.font(.body)`, `Kit.font(.title2, weight: .semibold)`, `Kit.figure()` for numbers
   - layout: `Kit.Space.xxs ... xxl` (4, 8, 12, 16, 24, 32, 48), `Kit.Radius.sm ... xl`

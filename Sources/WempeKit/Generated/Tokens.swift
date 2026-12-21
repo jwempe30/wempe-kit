@@ -41,6 +41,11 @@ extension Kit {
         public static let accentAmberText = ColorToken(name: "accentAmberText", light: 0x9A5B13, dark: 0xE0A050, system: nil)
         public static let accentAmberSolid = ColorToken(name: "accentAmberSolid", light: 0x9A5B13, dark: 0x9C5D16, system: nil)
         public static let accentAmberOnSolid = ColorToken(name: "accentAmberOnSolid", light: 0xFFFFFF, dark: 0xFFFFFF, system: nil)
+        public static let accentIndigoFill = ColorToken(name: "accentIndigoFill", light: 0x4B47C9, dark: 0x7976F0, system: nil)
+        public static let accentIndigoOn = ColorToken(name: "accentIndigoOn", light: 0xFFFFFF, dark: 0x0B0A2A, system: nil)
+        public static let accentIndigoText = ColorToken(name: "accentIndigoText", light: 0x4B47C9, dark: 0xA3A1FF, system: nil)
+        public static let accentIndigoSolid = ColorToken(name: "accentIndigoSolid", light: 0x4B47C9, dark: 0x5955ED, system: nil)
+        public static let accentIndigoOnSolid = ColorToken(name: "accentIndigoOnSolid", light: 0xFFFFFF, dark: 0xFFFFFF, system: nil)
         public static let successFg = ColorToken(name: "successFg", light: 0x276B44, dark: 0x4BBE7F, system: nil)
         public static let successBg = ColorToken(name: "successBg", light: 0xE7F1EA, dark: 0x12291D, system: nil)
         public static let warningFg = ColorToken(name: "warningFg", light: 0x8A5F12, dark: 0xD9A441, system: nil)
@@ -49,10 +54,11 @@ extension Kit {
         public static let dangerBg = ColorToken(name: "dangerBg", light: 0xF9E9E5, dark: 0x331D18, system: nil)
     }
 
-    /// Accents by app: teal for the Ledger apps, amber for AidenBrew.
+    /// Accents by app: teal for the Ledger apps, amber for AidenBrew, indigo for Link Deck.
     public enum AccentName: String, CaseIterable, Sendable {
         case teal
         case amber
+        case indigo
     }
 
     /// Dynamic Type styles with their web sizes (rem) for reference.
@@ -89,9 +95,11 @@ extension Kit.Accent {
         switch name {
         case .teal: Kit.Accent(fill: Kit.Tokens.accentTealFill.hexColor, on: Kit.Tokens.accentTealOn.hexColor, text: Kit.Tokens.accentTealText.hexColor, solid: Kit.Tokens.accentTealSolid.hexColor, onSolid: Kit.Tokens.accentTealOnSolid.hexColor)
         case .amber: Kit.Accent(fill: Kit.Tokens.accentAmberFill.hexColor, on: Kit.Tokens.accentAmberOn.hexColor, text: Kit.Tokens.accentAmberText.hexColor, solid: Kit.Tokens.accentAmberSolid.hexColor, onSolid: Kit.Tokens.accentAmberOnSolid.hexColor)
+        case .indigo: Kit.Accent(fill: Kit.Tokens.accentIndigoFill.hexColor, on: Kit.Tokens.accentIndigoOn.hexColor, text: Kit.Tokens.accentIndigoText.hexColor, solid: Kit.Tokens.accentIndigoSolid.hexColor, onSolid: Kit.Tokens.accentIndigoOnSolid.hexColor)
         }
     }
 
     public static var teal: Kit.Accent { named(.teal) }
     public static var amber: Kit.Accent { named(.amber) }
+    public static var indigo: Kit.Accent { named(.indigo) }
 }

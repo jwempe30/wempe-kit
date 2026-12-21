@@ -18,6 +18,11 @@
   --accent-amber-text: #9a5b13;
   --accent-amber-solid: #9a5b13;
   --accent-amber-on-solid: #ffffff;
+  --accent-indigo: #4b47c9;
+  --accent-indigo-contrast: #ffffff;
+  --accent-indigo-text: #4b47c9;
+  --accent-indigo-solid: #4b47c9;
+  --accent-indigo-on-solid: #ffffff;
   --accent: var(--accent-teal);
   --accent-contrast: var(--accent-teal-contrast);
   --accent-text: var(--accent-teal-text);
@@ -166,6 +171,11 @@
     --accent-amber-text: #e0a050;
     --accent-amber-solid: #9c5d16;
     --accent-amber-on-solid: #ffffff;
+    --accent-indigo: #7976f0;
+    --accent-indigo-contrast: #0b0a2a;
+    --accent-indigo-text: #a3a1ff;
+    --accent-indigo-solid: #5955ed;
+    --accent-indigo-on-solid: #ffffff;
     --accent: var(--accent-teal);
     --accent-contrast: var(--accent-teal-contrast);
     --accent-text: var(--accent-teal-text);
@@ -225,6 +235,11 @@
   --accent-amber-text: #e0a050;
   --accent-amber-solid: #9c5d16;
   --accent-amber-on-solid: #ffffff;
+  --accent-indigo: #7976f0;
+  --accent-indigo-contrast: #0b0a2a;
+  --accent-indigo-text: #a3a1ff;
+  --accent-indigo-solid: #5955ed;
+  --accent-indigo-on-solid: #ffffff;
   --accent: var(--accent-teal);
   --accent-contrast: var(--accent-teal-contrast);
   --accent-text: var(--accent-teal-text);
@@ -283,6 +298,11 @@
   --accent-amber-text: #9a5b13;
   --accent-amber-solid: #9a5b13;
   --accent-amber-on-solid: #ffffff;
+  --accent-indigo: #4b47c9;
+  --accent-indigo-contrast: #ffffff;
+  --accent-indigo-text: #4b47c9;
+  --accent-indigo-solid: #4b47c9;
+  --accent-indigo-on-solid: #ffffff;
   --accent: var(--accent-teal);
   --accent-contrast: var(--accent-teal-contrast);
   --accent-text: var(--accent-teal-text);

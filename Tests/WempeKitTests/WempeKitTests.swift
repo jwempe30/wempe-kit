@@ -93,8 +93,19 @@ import Testing
         #expect(Kit.Tokens.accentAmberFill.system == nil)
     }
 
+    @Test func indigoIsLinkDecksAccent() {
+        #expect(Kit.Tokens.accentIndigoFill.light == 0x4B47C9)
+        #expect(Kit.Tokens.accentIndigoFill.dark == 0x7976F0)
+        #expect(Kit.Tokens.accentIndigoOn.light == 0xFFFFFF)
+        #expect(Kit.Tokens.accentIndigoOn.dark == 0x0B0A2A)
+        #expect(Kit.Tokens.accentIndigoText.dark == 0xA3A1FF)
+        #expect(Kit.Tokens.accentIndigoSolid.dark == 0x5955ED)
+        #expect(Kit.Tokens.accentIndigoOnSolid.dark == 0xFFFFFF)
+        #expect(Kit.Tokens.accentIndigoFill.system == nil)
+    }
+
     @Test func everyAccentNameResolves() {
-        #expect(Kit.AccentName.allCases == [.teal, .amber])
+        #expect(Kit.AccentName.allCases == [.teal, .amber, .indigo])
         var light = EnvironmentValues()
         light.colorScheme = .light
         var dark = EnvironmentValues()
@@ -107,6 +118,9 @@ import Testing
         #expect(rgb(Kit.Accent.named(.amber).fill, light) == [154, 91, 19])
         #expect(rgb(Kit.Accent.amber.text, dark) == [224, 160, 80])
         #expect(rgb(Kit.Accent.teal.fill, light) == [15, 107, 92])
+        // 0x4B47C9 = (75, 71, 201); 0xA3A1FF = (163, 161, 255)
+        #expect(rgb(Kit.Accent.indigo.fill, light) == [75, 71, 201])
+        #expect(rgb(Kit.Accent.named(.indigo).text, dark) == [163, 161, 255])
     }
 }
 

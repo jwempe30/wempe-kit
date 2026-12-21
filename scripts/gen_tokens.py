@@ -283,7 +283,7 @@ def render_swift(tokens: dict) -> str:
                        f"light: {_hex_int(s[part]['light'])}, dark: {_hex_int(s[part]['dark'])}, system: nil)")
     out += ["    }", ""]
 
-    out += ["    /// Accents by app: teal for the Ledger apps, amber for AidenBrew.",
+    out += ["    /// Accents by app: teal for the Ledger apps, amber for AidenBrew, indigo for Link Deck.",
             "    public enum AccentName: String, CaseIterable, Sendable {"]
     for aname in tokens["accent"]:
         out.append(f"        case {aname}")
